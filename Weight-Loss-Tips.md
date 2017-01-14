@@ -1,0 +1,3 @@
+In this article you will discover my 5 Ultimate [Weight Loss Tips](http://www.trenboloneonline.com/customized-fat-loss-review/) that have helped me to go from weighing 285 pounds to reaching my ideal weight of 175 pounds in 12 months. I lost these 110 pounds of unwanted body fat while maintaining my lean [muscle mass](https://en.wikipedia.org/wiki/Muscle_mass).  This was in 1994, and what is most important, after creating this major health goal, I have been able to maintain my ideal body weight for almost 15 years. I am convinced that these 5 Ultimate [Weight Loss Tips](http://www.buyanadrolonline.com/phen375-reviews-results-where-to-buy/) can help you to accomplish similar results.
+
+![](http://i.imgur.com/ueYi66l.png)
