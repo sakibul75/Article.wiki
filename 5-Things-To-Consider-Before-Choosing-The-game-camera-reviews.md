@@ -1,6 +1,6 @@
 ![Game Camera](http://www.gamecamerareview.com/wp-content/uploads/2016/06/Browning-Strike-Force-Sub-Micro-10MP-Game-Camera.jpg)
 
-For those connected to the hunting season, there is no doubt a good and sturdy Game Camera [hunting camera](http://www.gamecamerareview.com/) is a must when in the bush. But what are some basics one should consider before purchasing? 
+For those connected to the hunting season, there is no doubt a good and sturdy Game Camera or [hunting camera](http://www.gamecamerareview.com/) is a must when in the bush. But what are some basics one should consider before purchasing? 
 
 First on the list is noting how well a particular unit detects activity. If the camera is too sensitive, or not sensitive enough, it won't capture what the hunter is looking for. On may be after a sparrow instead of a deer, or a truck instead of a buck. 
  
